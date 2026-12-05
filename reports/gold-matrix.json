@@ -1,0 +1,713 @@
+{
+  "total": 69,
+  "tp": 30,
+  "fp": 0,
+  "fn": 5,
+  "tn": 34,
+  "precision": 1.0,
+  "recall": 0.8571,
+  "reject_rate": 0.0,
+  "exact_match": 1.0,
+  "ambiguous_rate": 0.2899,
+  "thresholds": {
+    "precision": 0.9,
+    "recall": 0.85,
+    "reject_rate": 0.1
+  },
+  "passed": true,
+  "errors_by_rule": {
+    "confirmed": 5
+  },
+  "per_case": [
+    {
+      "case_id": "gold-pos-01",
+      "expected_state": "confirmed",
+      "expected_category": "BED",
+      "actual_state": "confirmed",
+      "actual_category": "BED",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-02",
+      "expected_state": "confirmed",
+      "expected_category": "DIAG",
+      "actual_state": "confirmed",
+      "actual_category": "DIAG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-03",
+      "expected_state": "confirmed",
+      "expected_category": "EXAM",
+      "actual_state": "confirmed",
+      "actual_category": "EXAM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-04",
+      "expected_state": "confirmed",
+      "expected_category": "LAB",
+      "actual_state": "confirmed",
+      "actual_category": "LAB",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-05",
+      "expected_state": "confirmed",
+      "expected_category": "TREAT",
+      "actual_state": "confirmed",
+      "actual_category": "TREAT",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-06",
+      "expected_state": "confirmed",
+      "expected_category": "SURG",
+      "actual_state": "confirmed",
+      "actual_category": "SURG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-07",
+      "expected_state": "confirmed",
+      "expected_category": "NURS",
+      "actual_state": "confirmed",
+      "actual_category": "NURS",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-08",
+      "expected_state": "confirmed",
+      "expected_category": "MATL",
+      "actual_state": "confirmed",
+      "actual_category": "MATL",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-09",
+      "expected_state": "confirmed",
+      "expected_category": "WMD",
+      "actual_state": "confirmed",
+      "actual_category": "WMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-10",
+      "expected_state": "confirmed",
+      "expected_category": "HMD",
+      "actual_state": "confirmed",
+      "actual_category": "HMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-11",
+      "expected_state": "confirmed",
+      "expected_category": "CPM",
+      "actual_state": "confirmed",
+      "actual_category": "CPM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-12",
+      "expected_state": "confirmed",
+      "expected_category": "GEN",
+      "actual_state": "confirmed",
+      "actual_category": "GEN",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-13",
+      "expected_state": "confirmed",
+      "expected_category": "REG",
+      "actual_state": "confirmed",
+      "actual_category": "REG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-14",
+      "expected_state": "confirmed",
+      "expected_category": "OTH",
+      "actual_state": "confirmed",
+      "actual_category": "OTH",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "code_exact 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-15",
+      "expected_state": "confirmed",
+      "expected_category": "BED",
+      "actual_state": "confirmed",
+      "actual_category": "BED",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-16",
+      "expected_state": "confirmed",
+      "expected_category": "DIAG",
+      "actual_state": "confirmed",
+      "actual_category": "DIAG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-17",
+      "expected_state": "confirmed",
+      "expected_category": "EXAM",
+      "actual_state": "confirmed",
+      "actual_category": "EXAM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-18",
+      "expected_state": "confirmed",
+      "expected_category": "LAB",
+      "actual_state": "confirmed",
+      "actual_category": "LAB",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-19",
+      "expected_state": "confirmed",
+      "expected_category": "TREAT",
+      "actual_state": "confirmed",
+      "actual_category": "TREAT",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-20",
+      "expected_state": "confirmed",
+      "expected_category": "SURG",
+      "actual_state": "confirmed",
+      "actual_category": "SURG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-21",
+      "expected_state": "confirmed",
+      "expected_category": "NURS",
+      "actual_state": "confirmed",
+      "actual_category": "NURS",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-22",
+      "expected_state": "confirmed",
+      "expected_category": "MATL",
+      "actual_state": "confirmed",
+      "actual_category": "MATL",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-23",
+      "expected_state": "confirmed",
+      "expected_category": "WMD",
+      "actual_state": "confirmed",
+      "actual_category": "WMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-24",
+      "expected_state": "confirmed",
+      "expected_category": "BED",
+      "actual_state": "confirmed",
+      "actual_category": "BED",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-25",
+      "expected_state": "confirmed",
+      "expected_category": "HMD",
+      "actual_state": "confirmed",
+      "actual_category": "HMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-26",
+      "expected_state": "confirmed",
+      "expected_category": "CPM",
+      "actual_state": "confirmed",
+      "actual_category": "CPM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-27",
+      "expected_state": "confirmed",
+      "expected_category": "GEN",
+      "actual_state": "confirmed",
+      "actual_category": "GEN",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-28",
+      "expected_state": "confirmed",
+      "expected_category": "REG",
+      "actual_state": "confirmed",
+      "actual_category": "REG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-29",
+      "expected_state": "confirmed",
+      "expected_category": "OTH",
+      "actual_state": "confirmed",
+      "actual_category": "OTH",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-pos-30",
+      "expected_state": "confirmed",
+      "expected_category": "WMD",
+      "actual_state": "confirmed",
+      "actual_category": "WMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "normalized 唯一命中"
+    },
+    {
+      "case_id": "gold-amb-01",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：重症监护是打包项；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-02",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：重症监护是打包项；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-03",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：抢救费含多项操作；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-04",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：换药含操作与材料；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-05",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：重症监护是打包项；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-06",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "四级匹配与残差规则均未命中，需人工裁定"
+    },
+    {
+      "case_id": "gold-amb-07",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "四级匹配与残差规则均未命中，需人工裁定"
+    },
+    {
+      "case_id": "gold-amb-08",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "四级匹配与残差规则均未命中，需人工裁定"
+    },
+    {
+      "case_id": "gold-amb-09",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "四级匹配与残差规则均未命中，需人工裁定"
+    },
+    {
+      "case_id": "gold-amb-10",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "加收/扩展项「加收」与 14 类无一一对应，须人工裁定"
+    },
+    {
+      "case_id": "gold-amb-11",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "加收/扩展项「加急」与 14 类无一一对应，须人工裁定"
+    },
+    {
+      "case_id": "gold-amb-12",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "加收/扩展项「加收」与 14 类无一一对应，须人工裁定"
+    },
+    {
+      "case_id": "gold-amb-13",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：麻醉归治疗或手术须确认；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-14",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：放射治疗跨治疗与手术；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-amb-15",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：介入治疗跨类目；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-rej-01",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_REVERSAL_NO_LINK",
+      "reason": "数据准入失败：E_REVERSAL_NO_LINK"
+    },
+    {
+      "case_id": "gold-rej-02",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_DIRECTION_CONFLICT",
+      "reason": "数据准入失败：E_DIRECTION_CONFLICT"
+    },
+    {
+      "case_id": "gold-rej-03",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_DIRECTION_CONFLICT",
+      "reason": "数据准入失败：E_DIRECTION_CONFLICT"
+    },
+    {
+      "case_id": "gold-rej-04",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_ZERO_AMOUNT",
+      "reason": "数据准入失败：E_ZERO_AMOUNT"
+    },
+    {
+      "case_id": "gold-rej-05",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_ZERO_AMOUNT",
+      "reason": "数据准入失败：E_ZERO_AMOUNT"
+    },
+    {
+      "case_id": "gold-rej-06",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_ITEM_NAME",
+      "reason": "数据准入失败：E_ITEM_NAME"
+    },
+    {
+      "case_id": "gold-rej-07",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_ITEM_NAME",
+      "reason": "数据准入失败：E_ITEM_NAME"
+    },
+    {
+      "case_id": "gold-rej-08",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_PERIOD",
+      "reason": "数据准入失败：E_PERIOD"
+    },
+    {
+      "case_id": "gold-rej-09",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_PERIOD",
+      "reason": "数据准入失败：E_PERIOD"
+    },
+    {
+      "case_id": "gold-rej-10",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_AMOUNT",
+      "reason": "数据准入失败：E_AMOUNT"
+    },
+    {
+      "case_id": "gold-rej-11",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_DICT_VERSION",
+      "reason": "数据准入失败：E_DICT_VERSION"
+    },
+    {
+      "case_id": "gold-rej-12",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_DICT_VERSION",
+      "reason": "数据准入失败：E_DICT_VERSION"
+    },
+    {
+      "case_id": "gold-rej-13",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_CROSS_PERIOD",
+      "reason": "数据准入失败：E_CROSS_PERIOD"
+    },
+    {
+      "case_id": "gold-rej-14",
+      "expected_state": "rejected",
+      "expected_category": null,
+      "actual_state": "rejected",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "E_ITEM_NAME",
+      "reason": "数据准入失败：E_ITEM_NAME"
+    },
+    {
+      "case_id": "gold-wrong-01",
+      "expected_state": "confirmed",
+      "expected_category": "CPM",
+      "actual_state": "confirmed",
+      "actual_category": "CPM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "残差语义消歧：中成药剂型优先于西药；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-02",
+      "expected_state": "confirmed",
+      "expected_category": "HMD",
+      "actual_state": "confirmed",
+      "actual_category": "HMD",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "残差语义消歧：饮片本体归中药饮片，代煎不改变本体；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-03",
+      "expected_state": "confirmed",
+      "expected_category": "SURG",
+      "actual_state": "confirmed",
+      "actual_category": "SURG",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "残差语义消歧：穿刺为有创操作归手术，不按引导方式归检查；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-04",
+      "expected_state": "confirmed",
+      "expected_category": "EXAM",
+      "actual_state": "confirmed",
+      "actual_category": "EXAM",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "残差语义消歧：动态心电图是检查类；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-05",
+      "expected_state": "confirmed",
+      "expected_category": "GEN",
+      "actual_state": "confirmed",
+      "actual_category": "GEN",
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "残差语义消歧：中医内科门诊诊疗归一般诊疗；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-06",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：医用氧气口径未定；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-07",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：陪护床不等于住院床位；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-08",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：重症监护是打包项；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-09",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：康复评定口径须确认；院内维护口径 · 经验推断 · 待财务处确认"
+    },
+    {
+      "case_id": "gold-wrong-10",
+      "expected_state": "ambiguous",
+      "expected_category": null,
+      "actual_state": "ambiguous",
+      "actual_category": null,
+      "correct": true,
+      "rejected_reason": "",
+      "reason": "多义项目，人工裁定：静配中心口径须确认；院内维护口径 · 经验推断 · 待财务处确认"
+    }
+  ]
+}

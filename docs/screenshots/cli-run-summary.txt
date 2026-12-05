@@ -1,0 +1,23 @@
+收入费用归类 · 批次 2026-10（口径版本 b9a59bbe64a2334d）
+  输入文件    /Users/kamini/Desktop/RUN/Agent-GIT-CLAUDE-gpt/projects/round_051_20261118_004445/revenue-category-mapping/tests/samples/his-revenue-2026-10.xlsx
+  读入流水    36 行（脏行 4 行已登记，不静默丢弃）
+  已归入14类  31 行 · 6992.50 元 · 覆盖 14 个类目
+  待人工裁定  5 行 · 3705.00 元
+  未归属差额  0.00 元（总额 − 已归入 − 待裁定）
+  模型降级    否（本次只走确定性路径，未调用模型）
+
+首条归属
+  case_id     2026-10-00001
+  项目        普通床位费（心血管内科 / 01010100）
+  归入        床位（BED）
+  命中方式    item_code_exact
+  原文依据    「普通床位费」（项目名第 1-5 字）
+  口径依据    domain/dictionaries/医保结算清单字段规范.md §1 医疗收费信息（转引 医保办发〔2021〕34 号《医疗保障基金结算清单及填写规范修订版》）
+  可回指      row:00001
+
+产物
+  out/2026-10/归属明细.csv
+  out/2026-10/待确认清单.csv
+  out/2026-10/勾稽报告.md
+  out/2026-10/manifest.json
+  out/2026-10/脏行清单.csv
